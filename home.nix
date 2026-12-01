@@ -105,9 +105,8 @@ in {
     markdownlint-cli2
     wl-clipboard
     teams-for-linux
-    #reaper
     opencode
-    #kicad
+    ardour
   ];
 
   fonts.fontconfig.enable = true;
